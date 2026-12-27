@@ -101,7 +101,7 @@ npm run build   # builds core + web viewer + VSCode extension
 
 ```bash
 npm run package --prefix vscode_extension
-code --install-extension vscode_extension/proofpulse-vscode-0.1.0.vsix
+code --install-extension vscode_extension/proofpulse-vscode-1.3.0.vsix
 ```
 
 Or via the UI: Extensions sidebar → `...` → "Install from VSIX..." → select the `.vsix` file. Reload VSCode after installing.

@@ -48,7 +48,7 @@ RUN npm ci --ignore-scripts \
 USER coder
 
 # Install ProofPulse extension
-RUN code-server --install-extension /home/coder/project/vscode_extension/proofpulse-vscode-0.1.0.vsix
+RUN code-server --install-extension /home/coder/project/vscode_extension/proofpulse-vscode-*.vsix
 
 # Install Dafny extension from Open VSX (published since v3.4.1)
 RUN code-server --install-extension dafny-lang.ide-vscode
