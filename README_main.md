@@ -28,7 +28,7 @@ If the pre-built image is not available:
 ```bash
 git clone --recursive <repo-url>
 cd ProofPulse
-docker build -f Dockerfile.devenv -t proofpulse-dev .
+docker build --platform linux/amd64 -f Dockerfile.devenv -t proofpulse-dev .
 ```
 
 #### Exporting the image as a tar.gz
